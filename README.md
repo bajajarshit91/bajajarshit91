@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Arshit Bajaj</h1>
-<h3 align="center">A passionate frontend developer from India</h3>
+<h3 align="center">Aspiring software develpor JAVA||DSA||Web development||building projects+solving porblem+learning everyday </h3>
 
 - 🌱 I’m currently learning **software development java||python||c||c++**
 
